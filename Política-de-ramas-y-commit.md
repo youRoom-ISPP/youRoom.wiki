@@ -15,7 +15,7 @@ A continuación, se asigna la tarea a las personas responsables se crea la rama.
 **Una rama debe tener el siguiente formato**: CU-#ID (donde CU serían las siglas del caso de uso asociado que implementa e ID el número identificador de la tarea que se indica en Project).
 
 Las siglas de los casos de uso asociados (CU) vienen definidas en el documento [Casos de uso](https://github.com/youRoom-ISPP/youRoom/wiki/Casos-de-uso).
-En caso de tener que realizar tareas no relacionadas con los casos de uso, la tarea y su rama asociada será simplemente el nombre de la tarea.
+En caso de tener que realizar tareas no relacionadas con los casos de uso, la tarea tendrá simplemente su nombre y la rama el nombre de la tarea más su identificador.
 
 ## Política de commits
 
