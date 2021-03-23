@@ -25,7 +25,7 @@ Para la realización de commit se incluirá un título descriptivo de la tarea, 
 
 Por ejemplo, para la tarea asociada al caso de uso Realizar publicación(RP), la tarea creada sería: 
 
-        RP-Implementar formulario
+        RP: Implementar formulario
 
 Para la creación de una rama asociada a esta tarea, la rama tendría un formato estilo:
         
@@ -46,3 +46,13 @@ Se recuerda que es imprescindible cumplimentar toda la información del PR (incl
 Todo PR debe tener asignado como mínimo a 2 revisores, siendo al menos uno de ellos un coordinador del proyecto.
 
 El PR será aceptado para merge con al menos la aprobación formal de uno de los revisores (debe aprobarla mediante revisión desde Github), siendo posible una aprobación verbal del resto. Todos los revisores están obligados a pronunciarse antes de que pueda darse por aceptado el PR.
+
+## Identificación y creación de incidencias
+
+Durante el desarrollo del trabajo pueden surgir incidencias en cuanto al código se refiere ya sea por errores no encontrados previamente o por la ausencia de una parte de una funcionalidad, por ejemplo. De cara a solucionar estos "issues" se establece la siguiente política respecto al manejo de las incidencias.
+
+En primer lugar, todas las incidencias tienen que aparecer en el tablero del proyecto a modo de tarea, la cual tendrá una **etiqueta** denominada "incidencia" sumada a las de "frontend" y "backend", según convenga. También se ha de asignar un milestone y el proyecto, de indicar el encargado de realizarla se encargarán los coordinadores. Además, la tarea debe ser titulada como se estableció en apartados anteriores: con el caso de uso al que pertenezca (si lo tiene) y un título representativo de la misma. En cuanto a la descripción, esta debe contener una **breve presentación** del hecho y en qué **rama** se ha dado, los **pasos** que hay que realizar para que se manifieste el error y alguna **orientación** de cara a su resolución.
+
+Estas tareas se resolverán en **ramas creadas a partir de aquella en la que se identificó el error**; es decir, si probando el código de la rama develop (para una muestra en clase, por ejemplo) se da alguna incidencia, la rama debe provenir de la develop. Para el nombrado de estas ramas se ha de **seguir la política de ramas** explicada en líneas anteriores, como si de una tarea normal se tratase.
+
+La **pull request** relacionada a la incidencia, una vez se haya solucionado, se realizará sobre su rama de partida y, en su descripción, debe incluir la **explicación del procedimiento de resolución**. Para lo demás, seguirá las directrices que se comentan en el apartado específico de las PR.
