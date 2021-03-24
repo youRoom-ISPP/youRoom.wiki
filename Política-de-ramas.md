@@ -14,3 +14,5 @@ A continuación, se asigna la tarea a las personas responsables se crea la rama.
 
 Las siglas de los casos de uso asociados (CU) vienen definidas en el documento [Casos de uso](https://github.com/youRoom-ISPP/youRoom/wiki/Casos-de-uso).
 En caso de tener que realizar tareas no relacionadas con los casos de uso, la tarea tendrá simplemente su nombre y la rama el nombre de la tarea más su identificador.
+
+[Volver a la política de repositorio](https://github.com/youRoom-ISPP/youRoom/wiki/Pol%C3%ADtica-de-repositorio)
