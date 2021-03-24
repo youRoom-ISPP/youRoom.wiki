@@ -1,3 +1,8 @@
+- [Política de ramas](https://github.com/youRoom-ISPP/youRoom2/wiki/Casos-de-uso)
+- [Política de commits](https://github.com/youRoom-ISPP/youRoom2/wiki/Pol%C3%ADtica-de-ramas-y-commit)
+- [Apertura de pull requests]()
+- [Identificación y notificación de incidencias]()
+
 ## Política de ramas
 
 Para la política de ramas, se aplicará la metodología propuesta desde la asignatura de ISSP. Se debe seguir rigurosamente el flujo del siguiente esquema.
