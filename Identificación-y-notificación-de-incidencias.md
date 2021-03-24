@@ -5,3 +5,5 @@ En primer lugar, todas las incidencias tienen que aparecer en el tablero del pro
 Estas tareas se resolverán en **ramas creadas a partir de aquella en la que se identificó el error**; es decir, si probando el código de la rama develop (para una muestra en clase, por ejemplo) se da alguna incidencia, la rama debe provenir de la develop. Para el nombrado de estas ramas se ha de **seguir la política de ramas** explicada en líneas anteriores, como si de una tarea normal se tratase.
 
 La **pull request** relacionada a la incidencia, una vez se haya solucionado, se realizará sobre su rama de partida y, en su descripción, debe incluir la **explicación del procedimiento de resolución**. Para lo demás, seguirá las directrices que se comentan en el apartado específico de las PR.
+
+[Volver a la política de repositorio](https://github.com/youRoom-ISPP/youRoom/wiki/Pol%C3%ADtica-de-repositorio)
