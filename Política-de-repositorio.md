@@ -1,5 +1,5 @@
-- [Política de ramas](https://github.com/youRoom-ISPP/youRoom2/wiki/Casos-de-uso)
-- [Política de commits](https://github.com/youRoom-ISPP/youRoom2/wiki/Pol%C3%ADtica-de-ramas-y-commit)
+- [Política de ramas]()
+- [Política de commits]()
 - [Apertura de pull requests]()
 - [Identificación y notificación de incidencias]()
 
