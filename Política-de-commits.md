@@ -15,3 +15,5 @@ Para la realización de un commit, este debe incluir un título y una descripci�
         Título descriptivo-#1
         
         Aquí se podría dar mayor detalle, tras la línea en blanco que debe separar el título del cuerpo...
+
+[Volver a la política de repositorio](https://github.com/youRoom-ISPP/youRoom/wiki/Pol%C3%ADtica-de-repositorio)
