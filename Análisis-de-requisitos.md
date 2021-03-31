@@ -1,8 +1,8 @@
 Para el producto software en desarrollo se han identificado los siguientes casos de uso.
 
 
-| ID  | Descripción |
-| ------------- | ------------- |
+|    ID    |     Descripción    |
+| -------- | ------------------ |
 | CU-001   | El usuario **debe poder** loguearse en el sistema.   |
 | CU-002   | El usuario **debe poder** consultar las publicaciones destacadas por otros usuarios.   |
 | CU-003   | El usuario **debe poder** consultar las publicaciones según una categoría seleccionada.   |
