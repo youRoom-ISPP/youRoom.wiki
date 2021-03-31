@@ -1,0 +1,33 @@
+Para el producto software en desarrollo se han identificado los siguientes casos de uso.
+| ID  | Descripción |
+| ------------- | ------------- |
+| CU-001   | El usuario debe poder loguearse en el sistema.   |
+| CU-002   | El usuario debe poder consultar las publicaciones destacadas por otros usuarios.   |
+| CU-003   | El usuario debe poder consultar las publicaciones según una categoría seleccionada.   |
+| CU-004   | El usuario debe poder publicar una fotografía, añadirle descripción y las categorías a las que pertenece. Asimismo, debe poder confirmar que quiere realizar una publicación.   |
+| CU-005   | El usuario debe poder añadir un enlace a la publicación. |
+| CU-006   | El usuario debe poder destacar desde su perfil una publicación.  |
+| CU-007   | El usuario debe poder valorar una publicación.   |
+| CU-008   | El usuario debe poder consultar las posiciones de otros usuarios en el ranking.  |
+| CU-009   | El usuario debe poder visualizar su perfil, donde podrá ver sus publicaciones.  |
+
+A su vez se establecen los siguientes requisitos de información
+
+| ID  | Entidad| Descripción |
+| ------------- | ------------- | ------------- |
+| RI-001   | UsuarioPerfil  | Debe tener los atributos: nombre usuario, email, contraseña y descripción. 
+| RI-002   | UsuarioPerfil  | Puede tener: un contador de vida, cero o muchas publicaciones, cero o muchas puntuaciones y ser o no ser premium. 
+| RI-003   | Publicación| Debe tener los atributos:  imagen, fecha de publicación, descripción, categorías, totalValoraciones y usuario propietario. 
+| RI-004   | Publicación| Puede tener: ser o no ser destacada, cero o muchos enlaces y cero o muchas puntuaciones. 
+| RI-005   | Etiqueta| Debe tener los atributos: nombre, enlace, porcentajeX, porcentajeY y publicación. 
+| RI-006   | Valoración| Debe tener los atributos: usuario realizador, publicación puntuada y la puntuación debe ser un entero de 1...5. 
+| RI-007   | Destacada | Debe tener los atributos: si está o no destacada, la fecha en al que fue destacada y que publicación se destaca. 
+| RI-008   | Premium | Debe tener los atributos: usuario premium y fecha en la que realizó las suscripción. 
+| RI-009   | ContadorVida | Debe tener los atributos: usuario al que le pertenece el contador, número de vidas compradas, número de vidas semanales y si está activado. 
+
+Con todo esto se definen las siguientes reglas de negocio.
+
+| ID  | Caso de uso| Descripción |
+| ------------- | ------------- | ------------- |
+| RN-001   | ContadorVida | 
+| RN-001   | ContadorVida | 
