@@ -12,3 +12,4 @@ Los casos de uso del proyecto, junto a la sigla a usar para la asignación de ra
 - Autenticación de usuario - AU
 - Visualizar perfil de usuario - PU
 - Pasarela de cobro - PC
+- Comentar publicaciones - CP
