@@ -14,3 +14,4 @@ Los casos de uso del proyecto, junto a la sigla a usar para la asignación de ra
 - Pasarela de cobro - PC
 - Comentar publicaciones - CP
 - Editar perfil - EP
+- Modificar publicación - MP
